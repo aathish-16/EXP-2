@@ -2,7 +2,7 @@
 
 | **Name: Aathish J| | **Reg. No.: 26013781 | |
 |---|---|---|---|
-| **Date: 04-12-26 | | **Batch / Section: B.E Cse | |
+| **Date: 04-12-26 | | **Batch / Section: 26ODJ121 | |
 
 ---
 
